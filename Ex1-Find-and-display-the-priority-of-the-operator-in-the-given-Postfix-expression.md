@@ -17,9 +17,9 @@ To write a C program to find and display the priority of the operator in the giv
 
 Program to find and display the priority of the operator in the given Postfix expression
 
-Developed by: ABISHEIK R
+Developed by: PRIYA VARSHINI P
 
-RegisterNumber:  212223040005
+RegisterNumber:  212224240119
 
 ```
 
